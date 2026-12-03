@@ -8,6 +8,6 @@
 
 
 # Cancelled phones. One device code per line.
-BDEP-8L32-JLWN-YNWL  # No.38 SSR SANATH GALAXY A12
+
 6LH4-WA7Q-KAW3-TF4H  # No.20 SANJEEVA REDDY MAMA DEVICE (deleted)
 BGSL-Z3XN-HQG7-NTA2  # No.33 RATAN HONOR (deleted)
